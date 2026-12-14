@@ -23,7 +23,7 @@ DISTROLESS_NON_ROOT_IMG ?= cgr.dev/chainguard/busybox:latest@sha256:5c46e3a84fa2
 .DEFAULT_GOAL := help
 
 # Tooling needed for mindthegap
-MINDTHEGAP_VERSION ?= v1.16.0
+MINDTHEGAP_VERSION ?= v1.26.4
 TOOLS_DIR ?= $(ROOT_DIR)/.local/tools
 
 MINDTHEGAP_BIN = $(TOOLS_DIR)/mindthegap
