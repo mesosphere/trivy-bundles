@@ -18,7 +18,7 @@ IMAGE_BUNDLE := $(IMAGE)-$(TAG).tar.gz
 IMAGES_FILE ?= $(ROOT_DIR)/images.txt
 TAGS_FILE ?= $(ROOT_DIR)/tags.txt
 
-DISTROLESS_NON_ROOT_IMG ?= cgr.dev/chainguard/busybox:latest@sha256:5c46e3a84fa2c0e9cb556bd5aacab23d9e36a0a35b65875406b2a6ac49e7ac92
+DISTROLESS_NON_ROOT_IMG ?= cgr.dev/chainguard/busybox:latest@sha256:582144840f2aa2fb7462e7e9c9cd61850bf2d1fd2f2b5c4a1f96728e02617f79
 
 .DEFAULT_GOAL := help
 
